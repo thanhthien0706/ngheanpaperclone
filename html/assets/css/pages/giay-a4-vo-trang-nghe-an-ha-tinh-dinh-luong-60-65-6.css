@@ -1,0 +1,172 @@
+.bg{opacity: 0; transition: opacity 1s; -webkit-transition: opacity 1s;} .bg-loaded{opacity: 1;}
+:root {--primary-color: #77bd9e;}.container-width, .full-width .ubermenu-nav, .container, .row{max-width: 1260px}.row.row-collapse{max-width: 1230px}.row.row-small{max-width: 1252.5px}.row.row-large{max-width: 1290px}.sticky-add-to-cart--active, #wrapper,#main,#main.dark{background-color: #f8f9fa}.header-main{height: 98px}#logo img{max-height: 98px}#logo{width:700px;}.header-bottom{min-height: 86px}.header-top{min-height: 40px}.transparent .header-main{height: 90px}.transparent #logo img{max-height: 90px}.has-transparent + .page-title:first-of-type,.has-transparent + #main > .page-title,.has-transparent + #main > div > .page-title,.has-transparent + #main .page-header-wrapper:first-of-type .page-title{padding-top: 170px;}.header.show-on-scroll,.stuck .header-main{height:70px!important}.stuck #logo img{max-height: 70px!important}.search-form{ width: 60%;}.header-bg-color {background-color: #ffffff}.header-bottom {background-color: #ffffff}.top-bar-nav > li > a{line-height: 16px }.header-main .nav > li > a{line-height: 16px }.stuck .header-main .nav > li > a{line-height: 50px }@media (max-width: 549px) {.header-main{height: 70px}#logo img{max-height: 70px}}.main-menu-overlay{background-color: #333333}.header-top{background-color:#ffffff!important;}/* Color */.accordion-title.active, .has-icon-bg .icon .icon-inner,.logo a, .primary.is-underline, .primary.is-link, .badge-outline .badge-inner, .nav-outline > li.active> a,.nav-outline >li.active > a, .cart-icon strong,[data-color='primary'], .is-outline.primary{color: #77bd9e;}/* Color !important */[data-text-color="primary"]{color: #77bd9e!important;}/* Background Color */[data-text-bg="primary"]{background-color: #77bd9e;}/* Background */.scroll-to-bullets a,.featured-title, .label-new.menu-item > a:after, .nav-pagination > li > .current,.nav-pagination > li > span:hover,.nav-pagination > li > a:hover,.has-hover:hover .badge-outline .badge-inner,button[type="submit"], .button.wc-forward:not(.checkout):not(.checkout-button), .button.submit-button, .button.primary:not(.is-outline),.featured-table .title,.is-outline:hover, .has-icon:hover .icon-label,.nav-dropdown-bold .nav-column li > a:hover, .nav-dropdown.nav-dropdown-bold > li > a:hover, .nav-dropdown-bold.dark .nav-column li > a:hover, .nav-dropdown.nav-dropdown-bold.dark > li > a:hover, .header-vertical-menu__opener ,.is-outline:hover, .tagcloud a:hover,.grid-tools a, input[type='submit']:not(.is-form), .box-badge:hover .box-text, input.button.alt,.nav-box > li > a:hover,.nav-box > li.active > a,.nav-pills > li.active > a ,.current-dropdown .cart-icon strong, .cart-icon:hover strong, .nav-line-bottom > li > a:before, .nav-line-grow > li > a:before, .nav-line > li > a:before,.banner, .header-top, .slider-nav-circle .flickity-prev-next-button:hover svg, .slider-nav-circle .flickity-prev-next-button:hover .arrow, .primary.is-outline:hover, .button.primary:not(.is-outline), input[type='submit'].primary, input[type='submit'].primary, input[type='reset'].button, input[type='button'].primary, .badge-inner{background-color: #77bd9e;}/* Border */.nav-vertical.nav-tabs > li.active > a,.scroll-to-bullets a.active,.nav-pagination > li > .current,.nav-pagination > li > span:hover,.nav-pagination > li > a:hover,.has-hover:hover .badge-outline .badge-inner,.accordion-title.active,.featured-table,.is-outline:hover, .tagcloud a:hover,blockquote, .has-border, .cart-icon strong:after,.cart-icon strong,.blockUI:before, .processing:before,.loading-spin, .slider-nav-circle .flickity-prev-next-button:hover svg, .slider-nav-circle .flickity-prev-next-button:hover .arrow, .primary.is-outline:hover{border-color: #77bd9e}.nav-tabs > li.active > a{border-top-color: #77bd9e}.widget_shopping_cart_content .blockUI.blockOverlay:before { border-left-color: #77bd9e }.woocommerce-checkout-review-order .blockUI.blockOverlay:before { border-left-color: #77bd9e }/* Fill */.slider .flickity-prev-next-button:hover svg,.slider .flickity-prev-next-button:hover .arrow{fill: #77bd9e;}/* Focus */.primary:focus-visible, .submit-button:focus-visible, button[type="submit"]:focus-visible { outline-color: #77bd9e!important; }/* Background Color */[data-icon-label]:after, .secondary.is-underline:hover,.secondary.is-outline:hover,.icon-label,.button.secondary:not(.is-outline),.button.alt:not(.is-outline), .badge-inner.on-sale, .button.checkout, .single_add_to_cart_button, .current .breadcrumb-step{ background-color:#dd2400; }[data-text-bg="secondary"]{background-color: #dd2400;}/* Color */.secondary.is-underline,.secondary.is-link, .secondary.is-outline,.stars a.active, .star-rating:before, .woocommerce-page .star-rating:before,.star-rating span:before, .color-secondary{color: #dd2400}/* Color !important */[data-text-color="secondary"]{color: #dd2400!important;}/* Border */.secondary.is-outline:hover{border-color:#dd2400}/* Focus */.secondary:focus-visible, .alt:focus-visible { outline-color: #dd2400!important; }body{color: #000000}h1,h2,h3,h4,h5,h6,.heading-font{color: #000000;}.header:not(.transparent) .header-nav-main.nav > li > a {color: #0a0a0a;}.header:not(.transparent) .header-nav-main.nav > li > a:hover,.header:not(.transparent) .header-nav-main.nav > li.active > a,.header:not(.transparent) .header-nav-main.nav > li.current > a,.header:not(.transparent) .header-nav-main.nav > li > a.active,.header:not(.transparent) .header-nav-main.nav > li > a.current{color: #81d742;}.header-nav-main.nav-line-bottom > li > a:before,.header-nav-main.nav-line-grow > li > a:before,.header-nav-main.nav-line > li > a:before,.header-nav-main.nav-box > li > a:hover,.header-nav-main.nav-box > li.active > a,.header-nav-main.nav-pills > li > a:hover,.header-nav-main.nav-pills > li.active > a{color:#FFF!important;background-color: #81d742;}a{color: #000000;}.has-equal-box-heights .box-image {padding-top: 100%;}.shop-page-title.featured-title .title-bg{ background-image: url("../../../assets/images/2026/10/giay-a4-vo-trang-nghe-an-ram-60-va-65.webp")!important;}@media screen and (min-width: 550px){.products .box-vertical .box-image{min-width: 300px!important;width: 300px!important;}}.absolute-footer, html{background-color: #ffffff}.header-vertical-menu__opener{background-color: #ffffff}.nav-vertical-fly-out > li + li {border-top-width: 1px; border-top-style: solid;}.header-vertical-menu__fly-out .nav-vertical-fly-out > li.menu-item > a:hover,.header-vertical-menu__fly-out .nav-vertical-fly-out > li.menu-item.current-dropdown > a {background-color: #dd3333;}/* Custom CSS *//* 05/09/2026: bản đồ Google Maps kho ở dải cuối trang (Absolute Footer) */.absolute-footer{padding:0 0 15px;}.absolute-footer .footer-primary{float:none;width:100%;}.absolute-footer .copyright-footer{width:100%;text-align:center;}.hh-map-footer .hh-map-title{margin:14px 0 10px;font-size:15px;line-height:1.5;color:#333;}.hh-map-footer .hh-map-title strong{color:#111;}.hh-map-footer .hh-map-title a{color:#d8461e;text-decoration:underline;font-weight:600;}.hh-map-footer .hh-map-title a:hover{color:#b23615;}.hh-map-footer iframe{width:100%;height:300px;border:0;display:block;}@media (max-width:549px){.hh-map-footer iframe{height:240px;}.hh-map-footer .hh-map-title{font-size:14px;padding:0 10px;}}/* 25/10/2026: điện thoại chỉ giữ nút gọi điện, ẩn YouTube/Messenger/Zalo/Bản đồ */@media (max-width:849px){.frame-button-contact .button-contact:not(:has(a[href^="tel:"])){display:none;}}.label-new.menu-item > a:after{content:"New";}.label-hot.menu-item > a:after{content:"Hot";}.label-sale.menu-item > a:after{content:"Sale";}.label-popular.menu-item > a:after{content:"Popular";}
+#section_875129721 {
+  padding-top: 30px;
+  padding-bottom: 30px;
+  background-color: rgb(255,255,255);
+}
+#text-3405982366 {
+  color: rgb(0,0,0);
+}
+#text-3405982366 > * {
+  color: rgb(0,0,0);
+}
+#text-566824406 {
+  color: rgb(0,0,0);
+}
+#text-566824406 > * {
+  color: rgb(0,0,0);
+}
+#image_320888801 {
+  width: 100%;
+}
+#text-2342850995 {
+  color: rgb(0, 0, 0);
+}
+#text-2342850995 > * {
+  color: rgb(0, 0, 0);
+}
+#section_865892814 {
+  padding-top: 30px;
+  padding-bottom: 30px;
+  background-color: rgb(255,255,255);
+}
+.frame-button-contact {
+            position: fixed;
+            right: 10px;
+            bottom: 3%;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            z-index: 9999;
+        }
+        .frame-button-contact img {
+            width: 55px;
+            height: 55px;
+            object-fit: cover;
+            border-radius: 50%;
+        }
+        .frame-button-contact #zalo-vr .phone-vr-circle-fill {
+            box-shadow: 0 0 0 0 #2196f3;
+            background-color: rgba(33, 150, 243, 0.7);
+        }
+        .frame-button-contact #zalo-vr .phone-vr-img-circle {
+            background-color: #2196f3;
+        }
+        .frame-button-contact #mess-vr .phone-vr-circle-fill {
+            box-shadow: 0 0 0 0 rgba(0, 178, 255, .7);
+            background-color: rgba(0, 178, 255, .7);
+        }
+        .frame-button-contact #mess-vr .phone-vr-img-circle {
+            background-color: #168aff;
+        }
+        .frame-button-contact #map-vr .phone-vr-circle-fill {
+            box-shadow: 0 0 0 0 #42b642;
+            background-color: #42b642;
+        }
+        .frame-button-contact #map-vr .phone-vr-img-circle {
+            background-color: green;
+        }
+        .frame-button-contact .button-contact {
+            position: relative;
+        }
+        .frame-button-contact .button-contact .phone-vr {
+            position: relative;
+            visibility: visible;
+            background-color: transparent;
+            width: 90px;
+            height: 90px;
+            cursor: pointer;
+            z-index: 11;
+            -webkit-backface-visibility: hidden;
+            -webkit-transform: translateZ(0);
+            transition: visibility 0.5s;
+            left: 0;
+            bottom: 0;
+            display: block;
+        }
+        .frame-button-contact .button-contact .phone-vr .phone-vr-circle-fill {
+            width: 65px;
+            height: 65px;
+            top: 12px;
+            left: 12px;
+            position: absolute;
+            box-shadow: 0 0 0 0 #c31d1d;
+            background-color: rgba(230, 8, 8, 0.7);
+            border-radius: 50%;
+            border: 2px solid transparent;
+            transition: all 0.5s;
+            -webkit-transform-origin: 50% 50%;
+            -ms-transform-origin: 50% 50%;
+            transform-origin: 50% 50%;
+            -webkit-animuiion: zoom 1.3s infinite;
+            animation: zoom 1.3s infinite;
+        }
+        .frame-button-contact .button-contact .phone-vr .phone-vr-img-circle {
+            background-color: #e60808;
+            width: 40px;
+            height: 40px;
+            line-height: 40px;
+            top: 25px;
+            left: 25px;
+            position: absolute;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            -webkit-animation: phonering-alo-circle-img-anim 1s infinite ease-in-out;
+            animation: phone-vr-circle-fill 1s infinite ease-in-out;
+        }
+        .frame-button-contact .button-contact .phone-vr .phone-vr-img-circle img {
+            max-height: 25px;
+            max-width: 27px;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            -moz-transform: translate(-50%, -50%);
+            -webkit-transform: translate(-50%, -50%);
+            -o-transform: translate(-50%, -50%);
+        }
+        @keyframes phone-vr-circle-fill {
+            0% {
+                -webkit-transform: rotate(0) scale(1) skew(1deg);
+            }
+            10% {
+                -webkit-transform: rotate(-25deg) scale(1) skew(1deg);
+            }
+            20% {
+                -webkit-transform: rotate(25deg) scale(1) skew(1deg);
+            }
+            30% {
+                -webkit-transform: rotate(-25deg) scale(1) skew(1deg);
+            }
+            40% {
+                -webkit-transform: rotate(25deg) scale(1) skew(1deg);
+            }
+            50% {
+                -webkit-transform: rotate(0) scale(1) skew(1deg);
+            }
+            100% {
+                -webkit-transform: rotate(0) scale(1) skew(1deg);
+            }
+        }
+        @keyframes zoom {
+            0% {
+                transform: scale(0.9);
+            }
+            70% {
+                transform: scale(1);
+                box-shadow: 0 0 0 15px transparent;
+            }
+            100% {
+                transform: scale(0.9);
+                box-shadow: 0 0 0 0 transparent;
+            }
+        }
+        @media (max-width: 1024px) {
+            .frame-button-contact {
+                gap: 0;
+                bottom: 0;
+                right: 0;
+            }
+        }

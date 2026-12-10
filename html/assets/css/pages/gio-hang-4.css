@@ -1,0 +1,11 @@
+@font-face {
+				font-family: "fl-icons";
+				font-display: block;
+				src: url("../../../assets/fonts/fl-icons.eot");
+				src:
+					url("../../../assets/fonts/fl-icons.eot#iefix?v=3.17.4") format("embedded-opentype"),
+					url("../../../assets/fonts/fl-icons.woff2") format("woff2"),
+					url("../../../assets/fonts/fl-icons.ttf") format("truetype"),
+					url("../../../assets/fonts/fl-icons.woff") format("woff"),
+					url("../../../assets/images/theme/fl-icons.svg#fl-icons") format("svg");
+			}

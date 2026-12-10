@@ -1,0 +1,97 @@
+/* MEGA MENU STYLES (Sản phẩm - 686) - Desktop Only */
+@media (min-width: 850px) {
+    .menu-item-686 > .sub-menu {
+        width: 1280px !important;
+        background: #fff;
+        padding: 30px !important;
+        
+        /* Animation base state */
+        display: flex !important;
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+        transform: translateX(-50%) translateY(20px);
+        transition: all 0.3s ease-out;
+
+        flex-wrap: wrap;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        border-radius: 4px;
+        left: 50% !important;
+        margin-left: 0 !important;
+        top: 100%;
+    }
+
+    .menu-item-686.current-dropdown > .sub-menu,
+    .menu-item-686:hover > .sub-menu {
+        opacity: 1 !important;
+        visibility: visible !important;
+        pointer-events: auto;
+        transform: translateX(-50%) translateY(0);
+    }
+
+    .menu-item-686 > .sub-menu > li.menu-item {
+        flex: 1;
+        min-width: 200px;
+        padding: 0 20px;
+        margin: 0;
+        list-style: none;
+        display: block !important;
+    }
+
+    .menu-item-686 > .sub-menu > li.menu-item:last-child {
+        border-right: none;
+    }
+
+    .menu-item-686 > .sub-menu > li.menu-item > a {
+        font-weight: 800;
+        text-transform: uppercase;
+        color: #000;
+        font-size: 14px;
+        margin-bottom: 15px;
+        display: block;
+        padding: 0;
+        white-space: normal;
+        line-height: 1.5;
+        overflow-wrap: break-word;
+        width: 100%;
+        border: none;
+    }
+
+    /* Sub-submenu of Mega Menu */
+    .menu-item-686 > .sub-menu > li.menu-item > ul.sub-menu {
+        display: block !important;
+        position: static !important;
+        box-shadow: none !important;
+        background: transparent !important;
+        padding: 0 !important;
+        border: none !important;
+        margin: 0 !important;
+        width: auto !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+        transform: none !important;
+    }
+
+    .menu-item-686 > .sub-menu > li.menu-item > ul.sub-menu > li {
+        list-style: none;
+        margin-bottom: 8px;
+        padding: 0;
+        display: block;
+        text-align: left;
+    }
+
+    .menu-item-686 > .sub-menu > li.menu-item > ul.sub-menu > li > a {
+        color: #777;
+        font-weight: normal;
+        text-transform: none;
+        font-size: 13px;
+        padding: 5px 0;
+        display: block;
+        transition: color 0.2s;
+    }
+
+    .menu-item-686 > .sub-menu > li.menu-item > ul.sub-menu > li > a:hover {
+        color: var(--primary-color, #77bd9e);
+    }
+}
+
