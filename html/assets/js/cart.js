@@ -39,7 +39,6 @@
     render();
   }
   const total = (items) => items.reduce((sum, item) => sum + item.price * item.qty, 0);
-  const count = (items) => items.reduce((sum, item) => sum + item.qty, 0);
 
   function add(product, qty) {
     const items = load();
@@ -102,7 +101,7 @@
     });
   }
 
-  /* ---------- Bảng giỏ hàng trượt và nút nổi ---------- */
+  /* ---------- Bảng giỏ hàng trượt ---------- */
   function renderPopup(items) {
     const box = $('#cart-popup .widget_shopping_cart_content');
     if (!box) return;
@@ -122,21 +121,6 @@
         el('a', { class: 'button wc-forward', href: 'gio-hang.html' }, 'Xem giỏ hàng'),
         el('a', { class: 'button checkout wc-forward', href: 'thanh-toan.html' }, 'Thanh toán')),
     );
-  }
-
-  /* Icon giỏ trên header của theme gốc bị ô tìm kiếm che, nên cần thêm nút nổi */
-  let fab;
-  function renderFab(items) {
-    // Trang giỏ hàng / thanh toán không có bảng giỏ trượt nên không cần nút
-    if (!$('#cart-popup')) return;
-    if (!fab) {
-      fab = el('a', { class: 'cart-fab', href: '#cart-popup' }, el('span', { class: 'cart-fab-count' }));
-      document.body.append(fab);
-    }
-    const n = count(items);
-    fab.hidden = n === 0;
-    fab.setAttribute('aria-label', `Giỏ hàng: ${n} sản phẩm`);
-    fab.firstChild.textContent = String(n);
   }
 
   /* ---------- Trang giỏ hàng ---------- */
@@ -347,7 +331,6 @@
   function render() {
     const items = load();
     renderPopup(items);
-    renderFab(items);
     renderCartPage(items);
     renderCheckout(items);
   }
